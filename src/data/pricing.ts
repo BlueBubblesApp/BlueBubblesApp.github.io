@@ -41,7 +41,7 @@ export const PLANS: readonly Plan[] = [
   {
     id: 'lifetime',
     name: 'Lifetime',
-    price: 55,
+    price: 60,
     description: 'One payment. Yours for good, with no recurring charge.',
   },
 ] as const;
